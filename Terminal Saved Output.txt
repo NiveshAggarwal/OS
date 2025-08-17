@@ -1,0 +1,290 @@
+Last login: Thu Feb  8 15:52:49 on ttys000
+/Users/niveshaggarwal/.zshrc:2: no matches found: python=/opt/homebrew/cellar/python*/bin/python3.11
+niveshaggarwal@Niveshs-MacBook-Air ~ % !ssh
+zsh: event not found: ssh
+niveshaggarwal@Niveshs-MacBook-Air ~ % ssh nivesh@sl2-69.cse.iitb.ac.in
+The authenticity of host 'sl2-69.cse.iitb.ac.in (10.130.154.69)' can't be established.
+ED25519 key fingerprint is SHA256:aLHUrjlijWWxKb4PSS65bk0gQXC6r9Q3EzExFJ6NeHQ.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'sl2-69.cse.iitb.ac.in' (ED25519) to the list of known hosts.
+nivesh@sl2-69.cse.iitb.ac.in's password: 
+Welcome to Ubuntu 22.04.1 LTS (GNU/Linux 5.15.0-91-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+  System information as of Thu Feb  8 16:21:25 IST 2024
+
+  System load:  0.046875           Processes:                226
+  Usage of /:   71.0% of 52.87GB   Users logged in:          0
+  Memory usage: 7%                 IPv4 address for docker0: 172.17.0.1
+  Swap usage:   0%                 IPv4 address for enp3s0:  10.130.154.69
+  Temperature:  47.0 C             IPv4 address for virbr0:  192.168.122.1
+
+
+Expanded Security Maintenance for Applications is not enabled.
+
+170 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+Failed to connect to https://changelogs.ubuntu.com/meta-release-lts. Check your Internet connection or proxy settings
+
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+nivesh@sl2-69:~$ ls
+nivesh@sl2-69:~$ ls
+nivesh@sl2-69:~$ cd ..
+nivesh@sl2-69:/users/ug22$ ls
+aakritic	 arnavgarg     chinmaykhokar   harshitm		kunalc		 nharsha	 rijulbhat	  sharvanee	   tanish	    veddanait
+abhaykantiwal	 arohanh       dayaswaroop     harshkumar	lohithreddy	 niharhingrajia  rishabhrp	  shashankb	   tanishkakabra    vigneshbadisa
+abhijeetanand	 aryaman       deeksha	       himanzu		lokeshmogulla	 nikils		 riswanakhan	  shashi	   tanmaycse	    vinayaklal
+adityaajey	 aryangupta    deeptanshumalu  himavamsi	loveshmahar	 nimishmanware	 rithik		  shivamkr	   tanmaygejapati   vishalbysani
+adityabusa	 aryankatiyar  deepthika       ishan		madhav		 niteshtomar	 rohit		  shravansr	   tanvi	    vishalnayak
+adityas		 ashishz       deevyanshumalu  jahnvishaw	mahaksahu	 nivesh		 rrushikesh	  shresth	   tecnarayan	    vishrutnmittal
+adwaikrishna	 asiitb        dheerajhash     jakharsh		manav		 nspcse		 sahilsriram	  shreyaskatdare   tejassharma	    vkarthikeya
+ahilkhancse	 atharvaab     dhvanilg        jaladhijoshi	mayankmotwani	 ojasmaheshwari  saisriram	  shriramkumar	   thomasbiju	    vsaisiddhartha
+akshath		 avanimawal    dionreji        jalajakshi	mayanksandh	 omkar		 sakshamraj	  siribhogi	   tsreyas	    yashjonjale
+amruthakanike	 ayane	       ekansh	       jashwanthkakara	mithila		 parthiv	 sakshamrathi	  smalldbigd	   ujjawal	    yeswanth
+ananyakul	 ayantanwar    eshaanpareek    jasmitha		mjain		 pavansekhar	 sambhavjain	  soham		   umeshkarthikeya  yourname
+ananyakunisetty  bhanuteja     gadhwal	       jayeshjadhav	mknined		 piyush		 sanchana	  soumitradarshan  umeshwari
+ananyarao	 bhavya        geetsinghi      johnjoseph	mrinalgarg	 piyushi	 sandeepn	  srijata	   urvigupta
+anileshbansal	 bhavyasrik    ghost	       jyvvs		mugdhabilotia	 prakashrathod	 sanojsvijendra   srishraddha	   utkarshpant
+anirudhgarg	 brianmackwan  gnanamahesh     kanakbarfa	mukhesh		 prasannanage	 sanskar	  suhas		   vardan
+ankeet		 bussaabhinay  gourish	       kanishk		myashwanth	 pratiksahoo	 sanskarsharma	  sukhmanmatta	   vardthyamadhu
+anoopamarapu	 chaitanyag    haren	       kavinarvind	nandanmanjunath  preethi	 saranya	  sureshgurram	   varshithsokv
+antrikshpunia	 chandrakant   haribhavsar     kforkavya	narendar	 rahulnaik	 saratherapaneni  suryansh	   varthikareddy
+anushkabhoir	 charan        harideep        krishrakholiya	navnitkumar	 rashmita	 satyankar	  suryanshs	   varunguptha
+arihantv	 charitha      harikaa	       ksaditya		navya		 revaksai	 shadow		  svanikgade	   vasavipriya
+nivesh@sl2-69:/users/ug22$ cd nivesh
+nivesh@sl2-69:~$ ls
+nivesh@sl2-69:~$ cd ..
+nivesh@sl2-69:/users/ug22$ cd atharvaab/
+-bash: cd: atharvaab/: Permission denied
+nivesh@sl2-69:/users/ug22$ cd nivesh
+nivesh@sl2-69:~$ ls
+nivesh@sl2-69:~$ wget https://www.cse.iitb.ac.in/~mythili/os/labs/xv6-public.tgz 
+--2024-02-08 16:23:45--  https://www.cse.iitb.ac.in/~mythili/os/labs/xv6-public.tgz
+Resolving www.cse.iitb.ac.in (www.cse.iitb.ac.in)... 10.129.3.3
+Connecting to www.cse.iitb.ac.in (www.cse.iitb.ac.in)|10.129.3.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 18220536 (17M) [application/x-gzip]
+Saving to: ‘xv6-public.tgz’
+
+xv6-public.tgz                           100%[==================================================================================>]  17.38M  24.9MB/s    in 0.7s    
+
+2024-02-08 16:23:47 (24.9 MB/s) - ‘xv6-public.tgz’ saved [18220536/18220536]
+
+nivesh@sl2-69:~$ tar -xf xv6-public.tgz
+
+nivesh@sl2-69:~$ 
+nivesh@sl2-69:~$ tar -xf xv6-public.tgz
+
+
+
+^C
+nivesh@sl2-69:~$ ls
+xv6-public  xv6-public.tgz
+nivesh@sl2-69:~$ cd xv6-public
+nivesh@sl2-69:~/xv6-public$ make
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie -fno-pic -O -nostdinc -I. -c bootmain.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie -fno-pic -nostdinc -I. -c bootasm.S
+ld -m    elf_i386 -N -e start -Ttext 0x7C00 -o bootblock.o bootasm.o bootmain.o
+objdump -S bootblock.o > bootblock.asm
+objcopy -S -O binary -j .text bootblock.o bootblock
+./sign.pl bootblock
+boot block is 451 bytes (max 510)
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o bio.o bio.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o console.o console.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o exec.o exec.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o file.o file.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o fs.o fs.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o ide.o ide.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o ioapic.o ioapic.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o kalloc.o kalloc.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o kbd.o kbd.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o lapic.o lapic.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o log.o log.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o main.o main.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o mp.o mp.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o picirq.o picirq.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o pipe.o pipe.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o proc.o proc.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o sleeplock.o sleeplock.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o spinlock.o spinlock.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o string.o string.c
+gcc -m32 -gdwarf-2 -Wa,-divide   -c -o swtch.o swtch.S
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o syscall.o syscall.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o sysfile.o sysfile.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o sysproc.o sysproc.c
+gcc -m32 -gdwarf-2 -Wa,-divide   -c -o trapasm.o trapasm.S
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o trap.o trap.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o uart.o uart.c
+./vectors.pl > vectors.S
+gcc -m32 -gdwarf-2 -Wa,-divide   -c -o vectors.o vectors.S
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o vm.o vm.c
+gcc -m32 -gdwarf-2 -Wa,-divide   -c -o entry.o entry.S
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie -fno-pic -nostdinc -I. -c entryother.S
+ld -m    elf_i386 -N -e start -Ttext 0x7000 -o bootblockother.o entryother.o
+objcopy -S -O binary -j .text bootblockother.o entryother
+objdump -S bootblockother.o > entryother.asm
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie -nostdinc -I. -c initcode.S
+ld -m    elf_i386 -N -e start -Ttext 0 -o initcode.out initcode.o
+objcopy -S -O binary initcode.out initcode
+objdump -S initcode.o > initcode.asm
+ld -m    elf_i386 -T kernel.ld -o kernel entry.o bio.o console.o exec.o file.o fs.o ide.o ioapic.o kalloc.o kbd.o lapic.o log.o main.o mp.o picirq.o pipe.o proc.o sleeplock.o spinlock.o string.o swtch.o syscall.o sysfile.o sysproc.o trapasm.o trap.o uart.o vectors.o vm.o  -b binary initcode entryother
+objdump -S kernel > kernel.asm
+objdump -t kernel | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$/d' > kernel.sym
+dd if=/dev/zero of=xv6.img count=10000
+10000+0 records in
+10000+0 records out
+5120000 bytes (5.1 MB, 4.9 MiB) copied, 0.113193 s, 45.2 MB/s
+dd if=bootblock of=xv6.img conv=notrunc
+1+0 records in
+1+0 records out
+512 bytes copied, 0.00883796 s, 57.9 kB/s
+dd if=kernel of=xv6.img seek=1 conv=notrunc
+393+1 records in
+393+1 records out
+201432 bytes (201 kB, 197 KiB) copied, 0.0149012 s, 13.5 MB/s
+nivesh@sl2-69:~/xv6-public$ make qemu-nox
+gcc -Werror -Wall -o mkfs mkfs.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o ulib.o ulib.c
+gcc -m32 -gdwarf-2 -Wa,-divide   -c -o usys.o usys.S
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o printf.o printf.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o umalloc.o umalloc.c
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o cat.o cat.c
+ld -m    elf_i386 -N -e main -Ttext 0 -o _cat cat.o ulib.o usys.o printf.o umalloc.o
+objdump -S _cat > cat.asm
+objdump -t _cat | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$/d' > cat.sym
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o echo.o echo.c
+ld -m    elf_i386 -N -e main -Ttext 0 -o _echo echo.o ulib.o usys.o printf.o umalloc.o
+objdump -S _echo > echo.asm
+objdump -t _echo | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$/d' > echo.sym
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o forktest.o forktest.c
+# forktest has less library code linked in - needs to be small
+# in order to be able to max out the proc table.
+ld -m    elf_i386 -N -e main -Ttext 0 -o _forktest forktest.o ulib.o usys.o
+objdump -S _forktest > forktest.asm
+gcc -fno-pic -static -fno-builtin -fno-strict-aliasing -O2 -Wall -MD -ggdb -m32 -Werror -fno-omit-frame-pointer -fno-stack-protector -fno-pie -no-pie   -c -o grep.o grep.c
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SeaBIOS (version 1.15.0-1)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+1FF8B4A0+1FECB4A0 CA00
+                                                                               
+
+
+Booting from Hard Disk..xv6...
+cpu0: starting 0
+sb: size 1000 nblocks 941 ninodes 200 nlog 30 logstart 2 inodestart 32 bmap start 58
+init: starting sh
+ls 
+.              1 1 512
+..             1 1 512
+README         2 2 2286
+cat            2 3 15464
+echo           2 4 14344
+forktest       2 5 8788
+grep           2 6 18308
+init           2 7 14964
+kill           2 8 14432
+ln             2 9 14328
+ls             2 10 16896
+mkdir          2 11 14452
+rm             2 12 14432
+sh             2 13 28488
+stressfs       2 14 15364
+usertests      2 15 13440
+wc             2 16 15888
+zombie         2 17 14012
+console        3 18 0
+$ testcase
+exec: fail
+exec testcase failed
+$ aQEMU: Terminated
+nivesh@sl2-69:~/xv6-public$ ls
+BUGS	    _wc		      cat.d	   entryother.S    fs.img	 initcode.d    kill.d	 main.c       picirq.d	runoff	     spinlock.o    sysfile.o  umalloc.c      wc.d
+LICENSE     _zombie	      cat.o	   entryother.asm  fs.o		 initcode.o    kill.o	 main.d       picirq.o	runoff.list  spinp	   sysproc.c  umalloc.d      wc.o
+Makefile    asm.h	      cat.sym	   entryother.d    gdbutil	 initcode.out  kill.sym  main.o       pipe.c	runoff.spec  stat.h	   sysproc.d  umalloc.o      wc.sym
+Notes	    bio.c	      console.c    entryother.o    grep.asm	 ioapic.c      lapic.c	 memide.c     pipe.d	runoff1      stressfs.asm  sysproc.o  user.h	     x86.h
+README	    bio.d	      console.d    exec.c	   grep.c	 ioapic.d      lapic.d	 memlayout.h  pipe.o	sh.asm	     stressfs.c    toc.ftr    usertests.asm  xv6.img
+TRICKS	    bio.o	      console.o    exec.d	   grep.d	 ioapic.o      lapic.o	 mkdir.asm    pr.pl	sh.c	     stressfs.d    toc.hdr    usertests.c    zombie.asm
+_cat	    bootasm.S	      cuth	   exec.o	   grep.o	 kalloc.c      ln.asm	 mkdir.c      printf.c	sh.d	     stressfs.o    trap.c     usertests.d    zombie.c
+_echo	    bootasm.d	      date.h	   fcntl.h	   grep.sym	 kalloc.d      ln.c	 mkdir.d      printf.d	sh.o	     stressfs.sym  trap.d     usertests.o    zombie.d
+_forktest   bootasm.o	      defs.h	   file.c	   ide.c	 kalloc.o      ln.d	 mkdir.o      printf.o	sh.sym	     string.c	   trap.o     usertests.sym  zombie.o
+_grep	    bootblock	      dot-bochsrc  file.d	   ide.d	 kbd.c	       ln.o	 mkdir.sym    printpcs	show1	     string.d	   trapasm.S  usys.S	     zombie.sym
+_init	    bootblock.asm     echo.asm	   file.h	   ide.o	 kbd.d	       ln.sym	 mkfs	      proc.c	sign.pl      string.o	   trapasm.o  usys.o
+_kill	    bootblock.o       echo.c	   file.o	   init.asm	 kbd.h	       log.c	 mkfs.c       proc.d	sleep1.p     swtch.S	   traps.h    vectors.S
+_ln	    bootblockother.o  echo.d	   forktest.asm    init.c	 kbd.o	       log.d	 mmu.h	      proc.h	sleeplock.c  swtch.o	   types.h    vectors.o
+_ls	    bootmain.c	      echo.o	   forktest.c	   init.d	 kernel        log.o	 mp.c	      proc.o	sleeplock.d  syscall.c	   uart.c     vectors.pl
+_mkdir	    bootmain.d	      echo.sym	   forktest.d	   init.o	 kernel.asm    ls.asm	 mp.d	      rm.asm	sleeplock.h  syscall.d	   uart.d     vm.c
+_rm	    bootmain.o	      elf.h	   forktest.o	   init.sym	 kernel.ld     ls.c	 mp.h	      rm.c	sleeplock.o  syscall.h	   uart.o     vm.d
+_sh	    buf.h	      entry.S	   fs.c		   initcode	 kernel.sym    ls.d	 mp.o	      rm.d	spinlock.c   syscall.o	   ulib.c     vm.o
+_stressfs   cat.asm	      entry.o	   fs.d		   initcode.S	 kill.asm      ls.o	 param.h      rm.o	spinlock.d   sysfile.c	   ulib.d     wc.asm
+_usertests  cat.c	      entryother   fs.h		   initcode.asm  kill.c        ls.sym	 picirq.c     rm.sym	spinlock.h   sysfile.d	   ulib.o     wc.c
+nivesh@sl2-69:~/xv6-public$ 
